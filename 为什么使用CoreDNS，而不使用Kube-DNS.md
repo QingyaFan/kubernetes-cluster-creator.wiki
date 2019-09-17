@@ -1,1 +1,8 @@
-Welcome to the kubernetes-cluster-creator wiki!
+
+
+# 部署CoreDNS
+
+- REVERSE_CIDRS
+- FEDERATIONS
+- UPSTREAMNAMESERVER
+- STUBDOMAINS
