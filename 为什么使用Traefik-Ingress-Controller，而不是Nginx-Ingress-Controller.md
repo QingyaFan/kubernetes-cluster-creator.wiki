@@ -1,1 +1,0 @@
-为什么使用Traefik Ingress Controller，而不是Nginx Ingress Controller
