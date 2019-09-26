@@ -6,3 +6,4 @@ Ingress是kubernetes中定义的一个API对象，管理外部对集群内服务
 
 负载均衡
 
+![Ingress的负载均衡](https://github.com/QingyaFan/container-cloud/blob/master/image/ingress-load-balance.png)
