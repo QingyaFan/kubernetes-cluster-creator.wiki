@@ -4,6 +4,10 @@
 
 Ingress是kubernetes中定义的一个API对象，管理外部对集群内服务的访问，如果把一个国家比作一个k8s集群，那么Ingress就是外交部。Ingress可以发挥负载均衡和虚拟主机的作用。
 
-负载均衡
+- Ingress实现负载均衡
 
 ![Ingress的负载均衡](https://github.com/QingyaFan/container-cloud/blob/master/image/ingress-load-balance.png)
+
+- Ingress实现虚拟主机
+
+![Ingress虚拟主机](https://github.com/QingyaFan/container-cloud/blob/master/image/ingress-virtual-host.png)
